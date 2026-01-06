@@ -9,8 +9,6 @@ import { Footer } from "./components/Footer";
 
 export default function App() {
   return (
-    <div className="text-blue-500 text-2xl font-bold">
-  Tailwind Working
     <div className="min-h-screen bg-black text-white">
       <Navigation />
       <Hero />
@@ -20,7 +18,6 @@ export default function App() {
       <Experience />
       <Contact />
       <Footer />
-    </div>
     </div>
   );
 }

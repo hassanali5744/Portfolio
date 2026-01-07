@@ -12,10 +12,28 @@ export function Contact() {
     message: "",
   });
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    // Form submission logic would go here
-    console.log("Form submitted:", formData);
+    try {
+      const res = await fetch('http://localhost:4000/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+
+      const json = await res.json();
+
+      if (res.ok && json.success) {
+        setFormData({ name: '', email: '', message: '' });
+        alert('Message sent successfully — I will get back to you soon.');
+      } else {
+        console.error('Send failed', json);
+        alert('Failed to send message. Please try again later or email hassann5744@gmail.com directly.');
+      }
+    } catch (err) {
+      console.error('Error sending message', err);
+      alert('An error occurred sending the message. Please try again later.');
+    }
   };
 
   return (
@@ -54,7 +72,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h3 className="text-xl mb-2">Email</h3>
-                  <p className="text-gray-400">alex.chen@example.com</p>
+                  <p className="text-gray-400">hassann5744@gmail.com</p>
                   <p className="text-gray-500 text-sm mt-1">Available 24/7</p>
                 </div>
               </div>
@@ -65,7 +83,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h3 className="text-xl mb-2">Phone</h3>
-                  <p className="text-gray-400">+1 (555) 123-4567</p>
+                  <p className="text-gray-400">+92-325-9621118</p>
                   <p className="text-gray-500 text-sm mt-1">Mon-Fri, 9AM-6PM</p>
                 </div>
               </div>
@@ -76,7 +94,7 @@ export function Contact() {
                 </div>
                 <div>
                   <h3 className="text-xl mb-2">Location</h3>
-                  <p className="text-gray-400">San Francisco, CA</p>
+                  <p className="text-gray-400">Lahore,Pakistan</p>
                   <p className="text-gray-500 text-sm mt-1">Open to remote work</p>
                 </div>
               </div>
@@ -86,14 +104,18 @@ export function Contact() {
                 <div className="flex gap-4">
                   <motion.a
                     whileHover={{ scale: 1.1, y: -2 }}
-                    href="#"
+                    href="https://github.com/hassanali5744"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="w-12 h-12 flex items-center justify-center bg-gradient-to-br from-gray-900 to-black border border-yellow-600/20 hover:border-yellow-600/50 rounded-lg transition-colors"
                   >
                     <Github className="w-5 h-5 text-yellow-600" />
                   </motion.a>
                   <motion.a
                     whileHover={{ scale: 1.1, y: -2 }}
-                    href="#"
+                    href="https://www.linkedin.com/in/hassan-ali-408310364/"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="w-12 h-12 flex items-center justify-center bg-gradient-to-br from-gray-900 to-black border border-yellow-600/20 hover:border-yellow-600/50 rounded-lg transition-colors"
                   >
                     <Linkedin className="w-5 h-5 text-yellow-600" />
@@ -119,6 +141,7 @@ export function Contact() {
             >
               <div>
                 <Input
+                  id="contact-name"
                   type="text"
                   placeholder="Your Name"
                   value={formData.name}

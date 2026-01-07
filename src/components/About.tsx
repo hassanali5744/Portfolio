@@ -41,9 +41,7 @@ export function About() {
               >
                 <div className="absolute -left-[9px] top-0 w-4 h-4 bg-yellow-600 rounded-full"></div>
                 <p className="text-lg leading-relaxed text-gray-300">
-                  I'm a passionate computer science professional with a strong foundation in
-                  software development and problem-solving. With experience in both frontend
-                  and backend technologies, I love creating seamless digital experiences.
+                  I am a Computer Science undergraduate at FAST-NUCES specializing in high-performance software development and AI/ML Research. My expertise ranges from building RAG-based AI systems and Full-Stack web architectures to low-level systems programming in 8088 Assembly. I am passionate about optimizing complex algorithms and designing robust, data-driven applications that bridge the gap between the register level and the cloud.
                 </p>
               </motion.div>
               

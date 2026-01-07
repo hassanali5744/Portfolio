@@ -33,7 +33,7 @@ export function Navigation() {
       <div className="max-w-6xl mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <a href="#" className="text-2xl bg-clip-text text-transparent bg-gradient-to-r from-yellow-400 to-yellow-600">
-            AC
+            HA
           </a>
           
           {/* Desktop Navigation */}

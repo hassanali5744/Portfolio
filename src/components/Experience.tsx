@@ -4,26 +4,22 @@ import { Briefcase, GraduationCap, Calendar } from "lucide-react";
 const experiences = [
   {
     type: "work",
-    title: "Senior Full Stack Developer",
-    company: "Tech Innovations Inc.",
-    period: "2023 - Present",
-    description: "Leading development of scalable web applications, mentoring junior developers, and implementing best practices.",
+    title: "AI/ML Intern",
+    company: "NETSOL Technologies, Lahore",
+    period: "August 2025",
+    description: "Contributed to AI-driven projects by applying machine learning models to solve real-world business challenges.",
     achievements: [
-      "Reduced app load time by 40% through optimization",
-      "Led a team of 5 developers on major project",
-      "Implemented CI/CD pipeline reducing deployment time by 60%",
+      "Assisted in data preprocessing, model evaluation, and performance optimization for intelligent solutions.",
     ],
   },
   {
     type: "work",
-    title: "Full Stack Developer",
-    company: "Digital Solutions Co.",
-    period: "2021 - 2023",
-    description: "Developed and maintained multiple client projects using React, Node.js, and cloud technologies.",
+    title: "Front Desk Officer (Intern)",
+    company: "FAST-NUCES, Lahore",
+    period: "June 2024 - August 2024",
+    description: "Managed student and visitor interactions, ensuring efficient front desk operations and timely query resolution.",
     achievements: [
-      "Built 15+ production applications",
-      "Improved code quality with testing coverage to 85%",
-      "Mentored 3 junior developers",
+      "Designed and implemented an information package to enhance campus communication and service accessibility.",
     ],
   },
 ];
@@ -31,28 +27,24 @@ const experiences = [
 const education = [
   {
     degree: "Bachelor of Science in Computer Science",
-    institution: "University of Technology",
-    period: "2017 - 2021",
-    description: "Graduated with honors. Focused on software engineering, algorithms, and data structures.",
+    institution: "FAST-NUCES, Lahore",
+    period: "2023 - Present",
+    description: "Focusing on software development, algorithms, and system design.",
     highlights: [
-      "GPA: 3.8/4.0",
-      "Dean's List all semesters",
-      "Led university coding club",
+      "Currently enrolled in the 3rd year of the program",
+      "Focus on high-performance software development",
     ],
   },
   {
-    degree: "Full Stack Web Development Bootcamp",
-    institution: "Code Academy",
-    period: "2020",
-    description: "Intensive program covering modern web development technologies and best practices.",
+    degree: "F.Sc. Pre-Engineering",
+    institution: "Punjab Group of Colleges, Lahore",
+    period: "2021 - 2023",
+    description: "Completed intermediate education with a strong foundation in mathematics and physics.",
     highlights: [
-      "Top 5% of class",
-      "Built 10+ full-stack projects",
-      "Graduated with distinction",
+      "Strong foundation in computer science principles",
     ],
   },
 ];
-
 export function Experience() {
   return (
     <section id="experience" className="py-20 px-4 relative bg-gradient-to-b from-black via-gray-950 to-black">

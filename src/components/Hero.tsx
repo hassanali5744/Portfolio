@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, Download, ArrowDown } from "lucide-react";
+import { Github, Linkedin, Mail, Phone, Download, ArrowDown } from "lucide-react";
 import { Button } from "./ui/button";
 import { ImageWithFallback } from "./figma/ImageWithFallback";
 
@@ -95,17 +95,33 @@ export function Hero() {
               className="flex flex-wrap gap-4 mb-8"
             >
               <Button
-  className="gap-2 bg-gradient-to-r from-yellow-600 to-yellow-500 hover:from-yellow-700 hover:to-yellow-600 text-black"
-  size="lg"
-  onClick={() => window.location.href = "mailto:hassann5744@gmail.com"}
->
-  <Mail className="w-4 h-4" />
-  Contact Me
-</Button>
-              <Button variant="outline" className="gap-2 border-yellow-600/50 text-yellow-600 hover:bg-yellow-600/10" size="lg">
+                className="gap-2 bg-gradient-to-r from-yellow-600 to-yellow-500 hover:from-yellow-700 hover:to-yellow-600 text-black"
+                size="lg"
+                onClick={() => {
+                  const el = document.getElementById('contact');
+                  if (el) {
+                    el.scrollIntoView({ behavior: 'smooth' });
+                    setTimeout(() => document.getElementById('contact-name')?.focus(), 600);
+                  } else {
+                    // fallback to mailto
+                    window.location.href = 'mailto:hassann5744@gmail.com';
+                  }
+                }}
+              >
+                <Mail className="w-4 h-4" />
+                Contact Me
+              </Button>
+
+              <a
+                href="http://localhost:4000/download-cv"
+                aria-label="Download CV"
+                className="inline-flex items-center gap-2 border border-yellow-600/50 text-yellow-600 px-4 py-2 rounded-lg hover:bg-yellow-600/10 transition-colors"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <Download className="w-4 h-4" />
                 Download CV
-              </Button>
+              </a>
             </motion.div>
             
             <motion.div
@@ -115,24 +131,39 @@ export function Hero() {
               className="flex gap-4"
             >
               <a
-                href="#"
+                href="https://github.com/hassanali5744"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-12 h-12 flex items-center justify-center border border-yellow-600/30 rounded-full text-yellow-600 hover:bg-yellow-600/10 hover:border-yellow-600 transition-all"
               >
                 <Github className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="https://www.linkedin.com/in/hassan-ali-408310364/"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-12 h-12 flex items-center justify-center border border-yellow-600/30 rounded-full text-yellow-600 hover:bg-yellow-600/10 hover:border-yellow-600 transition-all"
               >
                 <Linkedin className="w-5 h-5" />
               </a>
               <a
-                href="#"
+                href="mailto:hassann5744@gmail.com"
                 className="w-12 h-12 flex items-center justify-center border border-yellow-600/30 rounded-full text-yellow-600 hover:bg-yellow-600/10 hover:border-yellow-600 transition-all"
               >
                 <Mail className="w-5 h-5" />
               </a>
+              <a
+                href="tel:+923259621118"
+                className="w-12 h-12 flex items-center justify-center border border-yellow-600/30 rounded-full text-yellow-600 hover:bg-yellow-600/10 hover:border-yellow-600 transition-all"
+              >
+                <Phone className="w-5 h-5" />
+              </a>
             </motion.div>
+            <div className="mt-4 text-gray-400">
+              <p>
+                Lahore, Pakistan • <a href="mailto:hassann5744@gmail.com" className="hover:text-yellow-500">hassann5744@gmail.com</a> • <a href="tel:+923259621118" className="hover:text-yellow-500">+92-325-9621118</a>
+              </p>
+            </div>
           </motion.div>
           
           {/* Right side - Profile picture */}
@@ -168,7 +199,7 @@ export function Hero() {
                 className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-yellow-600/50 shadow-[0_0_50px_rgba(218,165,32,0.3)]"
               >
                 <ImageWithFallback
-                  src="https://images.unsplash.com/photo-1672685667592-0392f458f46f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBwb3J0cmFpdCUyMGhlYWRzaG90fGVufDF8fHx8MTc2NzY4Mzk3M3ww&ixlib=rb-4.1.0&q=80&w=1080"
+                  src="/pic1.jpg"
                   alt="Profile"
                   className="w-full h-full object-cover"
                 />

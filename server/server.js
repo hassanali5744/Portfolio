@@ -22,6 +22,23 @@ app.post('/api/contact', async (req, res) => {
   }
 
   try {
+    // If SMTP credentials are not configured, fallback to saving messages to disk for development/testing
+    const smtpConfigured = process.env.SMTP_USER && process.env.SMTP_PASS && process.env.SMTP_HOST;
+
+    if (!smtpConfigured) {
+      const messagesDir = path.join(__dirname, 'messages');
+      if (!fs.existsSync(messagesDir)) fs.mkdirSync(messagesDir, { recursive: true });
+      const safeName = (name || 'anonymous').replace(/[^a-z0-9-_]/gi, '_').slice(0, 40);
+      const filePath = path.join(messagesDir, `${Date.now()}-${safeName}.json`);
+      fs.writeFileSync(
+        filePath,
+        JSON.stringify({ name, email, message, receivedAt: new Date().toISOString() }, null, 2)
+      );
+      console.log('Saved contact message to', filePath);
+      // respond with success so the frontend behaves as if the message was sent
+      return res.json({ success: true, saved: true, file: filePath });
+    }
+
     // Create transporter using SMTP credentials from environment variables
     const transporter = nodemailer.createTransport({
       host: process.env.SMTP_HOST,

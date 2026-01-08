@@ -76,8 +76,8 @@ export function About() {
             </div>
             
             <div className="grid grid-cols-2 gap-6">
-              <StatCard number="50+" label="Projects Completed" delay={0.2} />
-              <StatCard number="3+" label="Years Experience" delay={0.3} />
+              <StatCard number="10+" label="Projects Completed" delay={0.2} />
+              <StatCard number="0.4+" label="Years Experience" delay={0.3} />
               <StatCard number="15+" label="Technologies" delay={0.4} />
               <StatCard number="100%" label="Dedication" delay={0.5} />
             </div>

@@ -5,36 +5,77 @@ import { ImageWithFallback } from "./figma/ImageWithFallback";
 
 const projects = [
   {
-    title: "E-Commerce Platform",
-    description: "A full-stack e-commerce solution with real-time inventory management, payment integration, and admin dashboard.",
-    image: "https://images.unsplash.com/photo-1555209183-8facf96a4349?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjb2RpbmclMjB3b3Jrc3BhY2UlMjBzZXR1cHxlbnwxfHx8fDE3Njc2NzU2Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    tags: ["React", "Node.js", "PostgreSQL", "Stripe"],
-    github: "#",
-    live: "#",
+    title: "Cyber-Crux",
+    description: "A cybersecurity-focused chatbot powered by Google’s Gemini; answers security questions, explains threats, and provides best-practice guidance.",
+    image: "/pic5.png",
+    tags: ["JavaScript", "Google Gemini", "Security", "Node.js", "Express", "React","Socket.io","SQLite"],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "High",
+    private: true,
   },
   {
-    title: "Task Management App",
-    description: "Collaborative task management tool with real-time updates, team collaboration features, and analytics.",
-    image: "https://images.unsplash.com/photo-1627634771121-fa3db5779f60?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXZlbG9wbWVudCUyMHByb2plY3R8ZW58MXx8fHwxNzY3NjE3ODQwfDA&ixlib=rb-4.1.0&q=80&w=1080",
-    tags: ["Next.js", "TypeScript", "MongoDB", "WebSocket"],
-    github: "#",
-    live: "#",
+    title: "RAG-Tavily-Chatbot",
+    description: "Python-based chatbot implementing Retrieval-Augmented Generation for accurate, context-aware responses.",
+    image: "/pic4.png",
+    tags: ["Python", "RAG", "NLP", "Machine Learning", "Flask","SQLite"],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "High",
   },
   {
-    title: "Mobile Fitness Tracker",
-    description: "Cross-platform fitness tracking app with workout plans, progress tracking, and social features.",
-    image: "https://images.unsplash.com/photo-1609921212029-bb5a28e60960?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtb2JpbGUlMjBhcHAlMjBkZXNpZ258ZW58MXx8fHwxNzY3NjAwODc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
-    tags: ["React Native", "Firebase", "Redux", "REST API"],
-    github: "#",
-    live: "#",
+    title: "Qalbiyah_Web",
+    description: "Web-based frontend version of the Qalbiyah concept with a focus on layout, components, and user-friendly design.",
+    image: "/pic10.png",
+    tags: ["HTML", "CSS", "JavaScript","React","TailwindCSS","Figma"],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "High",
   },
   {
-    title: "Analytics Dashboard",
-    description: "Real-time data visualization dashboard with customizable widgets and export functionality.",
-    image: "https://images.unsplash.com/photo-1759661966728-4a02e3c6ed91?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxkYXRhJTIwdmlzdWFsaXphdGlvbiUyMGRhc2hib2FyZHxlbnwxfHx8fDE3Njc2MDM3Nzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
-    tags: ["React", "D3.js", "Python", "FastAPI"],
-    github: "#",
-    live: "#",
+    title: "Sudoku",
+    description: "A logic-based Sudoku game implemented in Assembly Language with input validation and efficient low-level logic.",
+    image: "/pic6.png",
+    tags: ["Assembly"," Logic", "Game Development",],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "High",
+  },
+  {
+    title: "Solitaire-Game",
+    description: "Console-based C++ implementation of Klondike Solitaire featuring card movement rules and foundation piles.",
+    image: "/pic3.png",
+    tags: ["C++", "Game Development", "OOP", "Data Structures"],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "Medium",
+  },
+  {
+    title: "Social-Sphere-APP",
+    description: "Console-based social networking application with account creation, posting, and friend management.",
+    image: "/pic7.png",
+    tags: ["C++"," OOP", "Data Structures", "File Handling"],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "Medium",
+  },
+  {
+    title: "Time-Table-Maker",
+    description: "Utility to create and manage weekly schedules with optional Excel export support.",
+    image: "/pic8.png",
+    tags: ["C++", "Python", "JavaScript"],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "Medium",
+  },
+  {
+    title: "BRICK-BREAKER-GAME",
+    description: "Classic Brick Breaker game implementation showcasing collision detection and game logic in C++.",
+    image: "/pic9.png",
+    tags: ["C++"],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "Medium",
   },
 ];
 
@@ -90,27 +131,60 @@ export function Projects() {
                 <div className="p-6 relative">
                   <h3 className="text-2xl mb-2 group-hover:text-yellow-500 transition-colors">{project.title}</h3>
                   <p className="text-gray-400 mb-4">{project.description}</p>
-                  
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {project.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="px-3 py-1 bg-yellow-600/10 text-yellow-500 text-sm rounded-full border border-yellow-600/20"
-                      >
-                        {tag}
+
+                  <div className="flex items-center justify-between mb-4">
+                    <div className="flex flex-wrap gap-2">
+                      <span className="px-3 py-1 bg-yellow-600/10 text-yellow-500 text-sm rounded-full border border-yellow-600/20">
+                        Complexity: {project.complexity}
                       </span>
-                    ))}
+
+                      {project.tags.map((tag) => (
+                        <span
+                          key={tag}
+                          className="px-3 py-1 bg-yellow-600/10 text-yellow-500 text-sm rounded-full border border-yellow-600/20"
+                        >
+                          {tag}
+                        </span>
+                      ))}
+                    </div>
+
+                    {project.image ? (
+                      <span className="text-sm text-gray-400">Image ready</span>
+                    ) : (
+                      <span className="text-sm text-gray-500 italic">Image placeholder</span>
+                    )}
                   </div>
-                  
+
                   <div className="flex gap-3">
-                    <Button variant="outline" size="sm" className="gap-2 border-yellow-600/50 text-yellow-600 hover:bg-yellow-600/10">
-                      <Github className="w-4 h-4" />
-                      Code
-                    </Button>
-                    <Button size="sm" className="gap-2 bg-gradient-to-r from-yellow-600 to-yellow-500 hover:from-yellow-700 hover:to-yellow-600 text-black">
-                      <ExternalLink className="w-4 h-4" />
-                      Live Demo
-                    </Button>
+                    {project.private ? (
+                      <a href={project.github} target="_blank" rel="noopener noreferrer">
+                        <Button variant="outline" size="sm" className="gap-2 border-yellow-600/50 text-yellow-600 hover:bg-yellow-600/10">
+                          <Github className="w-4 h-4" />
+                          Private — Profile
+                        </Button>
+                      </a>
+                    ) : (
+                      <a href={project.github} target="_blank" rel="noopener noreferrer">
+                        <Button variant="outline" size="sm" className="gap-2 border-yellow-600/50 text-yellow-600 hover:bg-yellow-600/10">
+                          <Github className="w-4 h-4" />
+                          Code
+                        </Button>
+                      </a>
+                    )}
+
+                    {project.live ? (
+                      <a href={project.live} target="_blank" rel="noopener noreferrer">
+                        <Button size="sm" className="gap-2 bg-gradient-to-r from-yellow-600 to-yellow-500 hover:from-yellow-700 hover:to-yellow-600 text-black">
+                          <ExternalLink className="w-4 h-4" />
+                          Live Demo
+                        </Button>
+                      </a>
+                    ) : (
+                      <Button size="sm" className="gap-2 bg-gradient-to-r from-yellow-600 to-yellow-500 hover:from-yellow-700 hover:to-yellow-600 text-black" disabled>
+                        <ExternalLink className="w-4 h-4" />
+                        Live Demo
+                      </Button>
+                    )}
                   </div>
                 </div>
               </motion.div>

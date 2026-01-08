@@ -113,11 +113,10 @@ export function Hero() {
               </Button>
 
               <a
-                href="http://localhost:4000/download-cv"
+                href="/Hassan_CV.pdf"
                 aria-label="Download CV"
                 className="inline-flex items-center gap-2 border border-yellow-600/50 text-yellow-600 px-4 py-2 rounded-lg hover:bg-yellow-600/10 transition-colors"
-                target="_blank"
-                rel="noopener noreferrer"
+                download="Hassan_CV.pdf"
               >
                 <Download className="w-4 h-4" />
                 Download CV
@@ -213,7 +212,7 @@ export function Hero() {
                 transition={{ delay: 0.8, type: "spring" }}
                 className="absolute -bottom-4 -right-4 bg-gradient-to-br from-yellow-600 to-yellow-500 text-black px-6 py-3 rounded-full shadow-lg border-4 border-black"
               >
-                <p className="text-sm">3+ Years</p>
+                <p className="text-sm">0.4+ Years</p>
               </motion.div>
             </div>
           </motion.div>

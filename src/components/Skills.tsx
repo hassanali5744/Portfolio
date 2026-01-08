@@ -25,12 +25,12 @@ const skillCategories = [
   {
     icon: Smartphone,
     title: "Mobile Development",
-    skills: ["React Native", "Flutter", "iOS", "Android", "PWA"],
+    skills: ["React Native","Android"],
   },
   {
     icon: Terminal,
     title: "Tools & Others",
-    skills: ["Git", "CI/CD", "Linux", "Agile", "REST APIs"],
+    skills: ["Git", "CI/CD", "Linux", "REST APIs"],
   },
 ];
 

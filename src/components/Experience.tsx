@@ -4,22 +4,36 @@ import { Briefcase, GraduationCap, Calendar } from "lucide-react";
 const experiences = [
   {
     type: "work",
-    title: "AI/ML Intern",
-    company: "NETSOL Technologies, Lahore",
-    period: "August 2025",
-    description: "Contributed to AI-driven projects by applying machine learning models to solve real-world business challenges.",
+    title: "AI Voice Intern",
+    company: "Dravis Studio, Lahore",
+    period: "July 2026 - Present",
+    description: "Developing AI voice applications using modern speech and large language model technologies.",
     achievements: [
-      "Assisted in data preprocessing, model evaluation, and performance optimization for intelligent solutions.",
+      "Built and integrated speech-to-text, text-to-speech, and real-time voice agent solutions.",
+      "Designed conversational AI workflows with prompt engineering and API integrations.",
+      "Optimized accuracy, latency, and user experience through testing and deployment.",
     ],
   },
   {
     type: "work",
-    title: "Front Desk Officer (Intern)",
-    company: "FAST-NUCES, Lahore",
-    period: "June 2024 - August 2024",
-    description: "Managed student and visitor interactions, ensuring efficient front desk operations and timely query resolution.",
+    title: "AI & Software Development Intern",
+    company: "Satyron Private Limited, Lahore",
+    period: "March 2026 - June 2026",
+    description: "Developed and tested AI-powered applications using Python and modern AI frameworks.",
     achievements: [
-      "Designed and implemented an information package to enhance campus communication and service accessibility.",
+      "Built and evaluated machine learning models through data preprocessing, training, and performance optimization.",
+      "Worked with REST APIs and integrated AI features into software solutions.",
+    ],
+  },
+  {
+    type: "work",
+    title: "AI & ML Intern",
+    company: "NETSOL Technologies, Lahore",
+    period: "August 2025 - September 2025",
+    description: "Developed deep learning models for satellite image datasets and improved model performance through extensive experimentation.",
+    achievements: [
+      "Performed image preprocessing and augmentation to improve model generalization.",
+      "Optimized hyperparameters and achieved up to 78% classification accuracy.",
     ],
   },
 ];
@@ -28,20 +42,11 @@ const education = [
   {
     degree: "Bachelor of Science in Computer Science",
     institution: "FAST-NUCES, Lahore",
-    period: "2023 - Present",
-    description: "Focusing on software development, algorithms, and system design.",
+    period: "2023 - August 2027",
+    description: "Expected graduation in August 2027 with coursework in data structures, algorithms, systems programming, machine learning, and databases.",
     highlights: [
-      "Currently enrolled in the 3rd year of the program",
-      "Focus on high-performance software development",
-    ],
-  },
-  {
-    degree: "F.Sc. Pre-Engineering",
-    institution: "Punjab Group of Colleges, Lahore",
-    period: "2021 - 2023",
-    description: "Completed intermediate education with a strong foundation in mathematics and physics.",
-    highlights: [
-      "Strong foundation in computer science principles",
+      "Relevant coursework in data structures, algorithm design, systems programming, and machine learning",
+      "Strong foundation in software engineering, AI, and problem solving",
     ],
   },
 ];

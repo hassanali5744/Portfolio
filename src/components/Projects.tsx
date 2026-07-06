@@ -5,74 +5,158 @@ import { ImageWithFallback } from "./figma/ImageWithFallback";
 
 const projects = [
   {
+    title: "EchoHire – AI Interview Assistant",
+    description:
+      "A multi-modal AI interview platform featuring Retrieval-Augmented Generation (RAG), real-time coding assessments, automated ATS resume analysis, LinkedIn profile optimization, and AI-powered interview feedback.",
+    image: "/pic24.png",
+    tags: [
+      "React",
+      "FastAPI",
+      "LangChain",
+      "OpenAI API",
+      "RAG",
+      "Python",
+    ],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "Very High",
+    private: true,
+  },
+
+  {
+    title: "AI Voice Assistant",
+    description:
+      "A real-time conversational AI voice assistant built using LiveKit, Deepgram, ElevenLabs, and FastAPI with streaming Speech-to-Text, LLM reasoning, and Text-to-Speech responses.",
+    image: "/pic23.jfif",
+    tags: [
+      "React",
+      "FastAPI",
+      "LiveKit",
+      "Deepgram",
+      "ElevenLabs",
+      "Python",
+    ],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "Very High",
+  },
+
+  {
+    title: "AI RAG Chatbot",
+    description:
+      "Context-aware conversational chatbot using LangChain, Tavily real-time search, FastAPI, and MySQL-backed session memory for persistent multi-turn conversations.",
+    image: "/pic25.png",
+    tags: [
+      "Python",
+      "FastAPI",
+      "LangChain",
+      "Tavily",
+      "MySQL",
+      "RAG",
+    ],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "High",
+  },
+
+  {
     title: "Cyber-Crux",
-    description: "A cybersecurity-focused chatbot powered by Google’s Gemini; answers security questions, explains threats, and provides best-practice guidance.",
+    description:
+      "Interactive cybersecurity learning platform featuring multiple learning paths, AI-powered assistance, authentication, progress tracking, and secure backend services.",
     image: "/pic5.png",
-    tags: ["JavaScript", "Google Gemini", "Security", "Node.js", "Express", "React","Socket.io","SQLite"],
+    tags: [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Express",
+      "Socket.io",
+      "Gemini AI",
+    ],
     github: "https://github.com/hassanali5744",
     live: "",
     complexity: "High",
     private: true,
   },
+
   {
-    title: "RAG-Tavily-Chatbot",
-    description: "Python-based chatbot implementing Retrieval-Augmented Generation for accurate, context-aware responses.",
-    image: "/pic4.png",
-    tags: ["Python", "RAG", "NLP", "Machine Learning", "Flask","SQLite"],
+    title: "Satellite Image Super-Resolution",
+    description:
+      "Deep learning pipeline built with SwinIR and PyTorch for enhancing low-resolution satellite imagery. Trained on the WorldStrat dataset using Kaggle GPUs with preprocessing and augmentation.",
+    image: "/pic21.png",
+    tags: [
+      "PyTorch",
+      "OpenCV",
+      "SwinIR",
+      "Deep Learning",
+      "Kaggle",
+    ],
+    github: "https://github.com/hassanali5744",
+    live: "",
+    complexity: "Very High",
+  },
+
+  {
+    title: "Pothole Detection System",
+    description:
+      "Computer vision application using YOLOv11 to detect and classify potholes from road images in real time using the RDD2022 dataset.",
+    image: "/pic22.jpg",
+    tags: [
+      "Python",
+      "YOLOv11",
+      "OpenCV",
+      "Computer Vision",
+      "Deep Learning",
+    ],
     github: "https://github.com/hassanali5744",
     live: "",
     complexity: "High",
   },
+
   {
-    title: "Qalbiyah_Web",
-    description: "Web-based frontend version of the Qalbiyah concept with a focus on layout, components, and user-friendly design.",
+    title: "Qalbiyah Web",
+    description:
+      "Full-stack Islamic learning platform developed with the MERN stack, featuring user authentication, structured educational content, and interactive progress tracking.",
     image: "/pic10.png",
-    tags: ["HTML", "CSS", "JavaScript","React","TailwindCSS","Figma"],
+    tags: [
+      "MongoDB",
+      "Express",
+      "React",
+      "Node.js",
+      "JWT",
+      "TailwindCSS",
+    ],
     github: "https://github.com/hassanali5744",
     live: "",
     complexity: "High",
   },
+
   {
-    title: "Sudoku",
-    description: "A logic-based Sudoku game implemented in Assembly Language with input validation and efficient low-level logic.",
+    title: "Sudoku Solver",
+    description:
+      "Implemented a complete Sudoku solver in x86 Assembly using register-level programming, interrupt handling, and optimized low-level algorithms.",
     image: "/pic6.png",
-    tags: ["Assembly"," Logic", "Game Development",],
+    tags: [
+      "Assembly",
+      "8088",
+      "Low-Level Programming",
+      "Algorithms",
+    ],
     github: "https://github.com/hassanali5744",
     live: "",
     complexity: "High",
   },
+
   {
-    title: "Solitaire-Game",
-    description: "Console-based C++ implementation of Klondike Solitaire featuring card movement rules and foundation piles.",
+    title: "Solitaire Game",
+    description:
+      "Console-based implementation of Klondike Solitaire featuring complete game logic, foundation piles, card movement rules, and object-oriented architecture.",
     image: "/pic3.png",
-    tags: ["C++", "Game Development", "OOP", "Data Structures"],
-    github: "https://github.com/hassanali5744",
-    live: "",
-    complexity: "Medium",
-  },
-  {
-    title: "Social-Sphere-APP",
-    description: "Console-based social networking application with account creation, posting, and friend management.",
-    image: "/pic7.png",
-    tags: ["C++"," OOP", "Data Structures", "File Handling"],
-    github: "https://github.com/hassanali5744",
-    live: "",
-    complexity: "Medium",
-  },
-  {
-    title: "Time-Table-Maker",
-    description: "Utility to create and manage weekly schedules with optional Excel export support.",
-    image: "/pic8.png",
-    tags: ["C++", "Python", "JavaScript"],
-    github: "https://github.com/hassanali5744",
-    live: "",
-    complexity: "Medium",
-  },
-  {
-    title: "BRICK-BREAKER-GAME",
-    description: "Classic Brick Breaker game implementation showcasing collision detection and game logic in C++.",
-    image: "/pic9.png",
-    tags: ["C++"],
+    tags: [
+      "C++",
+      "OOP",
+      "Data Structures",
+      "Game Development",
+    ],
     github: "https://github.com/hassanali5744",
     live: "",
     complexity: "Medium",

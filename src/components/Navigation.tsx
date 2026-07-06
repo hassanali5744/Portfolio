@@ -26,53 +26,39 @@ export function Navigation() {
     <motion.nav
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-black/90 backdrop-blur-lg border-b border-yellow-600/20" : "bg-transparent"
-      }`}
+      className="fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[min(92vw,72rem)]"
     >
-      <div className="max-w-6xl mx-auto px-4">
-        <div className="flex items-center justify-between h-16">
-          <a href="#" className="text-2xl bg-clip-text text-transparent bg-gradient-to-r from-yellow-400 to-yellow-600">
+      <div className={`rounded-full border px-4 py-3 transition-all duration-300 ${isScrolled ? "border-yellow-600/30 bg-black/70 backdrop-blur-xl shadow-[0_0_40px_rgba(218,165,32,0.12)]" : "border-white/10 bg-black/40 backdrop-blur-md"}`}>
+        <div className="flex items-center justify-between">
+          <a href="#" className="text-lg font-semibold tracking-[0.3em] text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 to-yellow-600">
             HA
           </a>
-          
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center gap-8">
+
+          <div className="hidden md:flex items-center gap-6">
             {navItems.map((item) => (
               <a
                 key={item.label}
                 href={item.href}
-                className="text-gray-300 hover:text-yellow-500 transition-colors relative group"
+                className="text-sm text-gray-300 transition-colors hover:text-yellow-500 relative group"
               >
                 {item.label}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-yellow-600 to-yellow-400 group-hover:w-full transition-all duration-300"></span>
+                <span className="absolute -bottom-1 left-0 h-0.5 w-0 bg-gradient-to-r from-yellow-600 to-yellow-400 transition-all duration-300 group-hover:w-full"></span>
               </a>
             ))}
           </div>
-          
-          {/* Mobile Menu Button */}
+
           <button
-            className="md:hidden text-yellow-600 border border-yellow-600/30 rounded-lg p-2 hover:bg-yellow-600/10 transition-colors"
+            className="md:hidden rounded-full border border-yellow-600/30 p-2 text-yellow-600 transition-colors hover:bg-yellow-600/10"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
-            {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+            {isMobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </button>
         </div>
-        
-        {/* Mobile Navigation */}
+
         {isMobileMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="md:hidden py-4 border-t border-yellow-600/20"
-          >
+          <motion.div initial={{ opacity: 0, y: -10 }} animate={{ opacity: 1, y: 0 }} className="md:hidden mt-3 border-t border-yellow-600/20 pt-3">
             {navItems.map((item) => (
-              <a
-                key={item.label}
-                href={item.href}
-                className="block py-3 text-gray-300 hover:text-yellow-500 transition-colors border-l-2 border-transparent hover:border-yellow-600 pl-4"
-                onClick={() => setIsMobileMenuOpen(false)}
-              >
+              <a key={item.label} href={item.href} className="block py-2 text-sm text-gray-300 transition-colors hover:text-yellow-500" onClick={() => setIsMobileMenuOpen(false)}>
                 {item.label}
               </a>
             ))}

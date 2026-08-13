@@ -1,8 +1,48 @@
-/* Custom animations */
+/* =========================================================
+   APP.CSS
+   Global styles + custom animations
+   ========================================================= */
+
+
+/* =========================================================
+   1. GLOBAL / ROOT STYLES
+   ========================================================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #020617;
+  background-image:
+    radial-gradient(
+      circle at top left,
+      rgba(250, 204, 21, 0.12),
+      transparent 24%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      rgba(251, 191, 36, 0.08),
+      transparent 18%
+    );
+  color: #f8fafc;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+
+/* =========================================================
+   2. CUSTOM ANIMATIONS
+   ========================================================= */
+
 @keyframes fade-in {
   from {
     opacity: 0;
   }
+
   to {
     opacity: 1;
   }
@@ -13,6 +53,7 @@
     opacity: 0;
     transform: translateY(30px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
@@ -24,10 +65,16 @@
   100% {
     background-position: 0% 50%;
   }
+
   50% {
     background-position: 100% 50%;
   }
 }
+
+
+/* =========================================================
+   3. ANIMATION UTILITY CLASSES
+   ========================================================= */
 
 .animate-fade-in {
   animation: fade-in 1s ease-out;
@@ -54,20 +101,10 @@
   animation-delay: 1s;
 }
 
-body {
-  background-color: #020617;
-  background-image: radial-gradient(circle at top left, rgba(250, 204, 21, 0.12), transparent 24%),
-    radial-gradient(circle at bottom right, rgba(251, 191, 36, 0.08), transparent 18%);
-  color: #f8fafc;
-}
 
-#root {
-  min-height: 100vh;
-}
-
-html {
-  scroll-behavior: smooth;
-}
+/* =========================================================
+   4. GLASS / UI COMPONENTS
+   ========================================================= */
 
 .glass-panel {
   background: rgba(255, 255, 255, 0.04);
@@ -87,6 +124,11 @@ html {
   color: rgba(253, 224, 71, 0.95);
   font-size: 0.9rem;
 }
+
+
+/* =========================================================
+   5. SOCIAL BUTTONS
+   ========================================================= */
 
 .social-pill {
   display: flex;
@@ -108,6 +150,11 @@ html {
   background: rgba(234, 179, 8, 0.1);
 }
 
+
+/* =========================================================
+   6. SCROLLBAR
+   ========================================================= */
+
 ::-webkit-scrollbar {
   width: 10px;
 }
@@ -125,8 +172,32 @@ html {
   background: #f5c542;
 }
 
+
+/* =========================================================
+   7. TEXT SELECTION
+   ========================================================= */
+
 ::selection {
   background: rgba(234, 179, 8, 0.3);
   color: white;
 }
 
+
+/* =========================================================
+   8. ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
